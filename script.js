@@ -90,21 +90,6 @@ const pets = [animalOne, animalTwo, animalThree];
 
 // Gestione del form e visualizzazione
 document.addEventListener('DOMContentLoaded', function() {
-    // Mostra risultati esercizio 1
-    const usersResultDiv = document.getElementById('users-result');
-    if (usersResultDiv) {
-        const originalConsoleLog = console.log;
-        let userComparisonResult = '';
-        
-        console.log = function(message) {
-            userComparisonResult += message + '<br>';
-            originalConsoleLog.apply(console, arguments);
-        };
-        
-        userX.comparison(userY);
-        console.log = originalConsoleLog;
-        usersResultDiv.innerHTML = userComparisonResult;
-    }
     
     // Gestione form animali
     const petForm = document.getElementById('pet-form');
